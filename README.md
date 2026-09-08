@@ -653,6 +653,7 @@ Collection of LeetCode questions solved.
 | [3567-convert-date-to-binary](https://github.com/Manzoor-22/LeetCode/tree/master/3567-convert-date-to-binary) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Manzoor-22/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Manzoor-22/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3870-count-commas-in-range](https://github.com/Manzoor-22/LeetCode/tree/master/3870-count-commas-in-range) |
 ## Randomized
 |  |
 | ------- |
